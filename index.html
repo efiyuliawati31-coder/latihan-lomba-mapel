@@ -1,0 +1,1363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Soal Lomba Mapel SD Tingkat Kabupaten</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f7ff;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-lg py-4 px-6 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-3">
+                <div class="bg-white text-blue-600 p-2 rounded-xl shadow-md">
+                    <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold tracking-wide">KISI-KISI LOMBA MAPEL SD</h1>
+                    <p class="text-xs text-blue-100 font-medium">Tingkat Kabupaten • Bahan Belajar Mandiri</p>
+                </div>
+            </div>
+            <div class="bg-blue-500/30 px-4 py-1.5 rounded-full text-xs font-semibold border border-blue-400/30">
+                Fokus Level 2 & Level 3
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-6xl w-full mx-auto px-4 py-8">
+
+        <!-- STEP 1: Welcome & Setup Menu -->
+        <div id="setup-panel" class="space-y-8">
+            <!-- Banner Informational -->
+            <div class="bg-gradient-to-r from-amber-400 to-orange-500 rounded-3xl p-6 sm:p-8 text-white shadow-xl flex flex-col md:flex-row justify-between items-center gap-6 relative overflow-hidden">
+                <div class="space-y-3 z-10">
+                    <span class="bg-white/20 text-white text-xs px-3 py-1 rounded-full font-bold uppercase tracking-widest">Ayo Berlatih!</span>
+                    <h2 class="text-3xl font-extrabold leading-tight">Siap Menjadi Juara Kabupaten?</h2>
+                    <p class="text-sm text-white/95 max-w-lg">
+                        Latihan soal dirancang acak dengan variasi angka dan materi berdasarkan kisi-kisi resmi. Selesaikan soal dengan cermat dan raih skor tertinggi!
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-2 text-xs">
+                        <span class="bg-white/20 px-3 py-1 rounded-lg flex items-center gap-1.5 font-medium"><i class="fa-solid fa-bolt text-yellow-300"></i> Nilai Acak Dinamis</span>
+                        <span class="bg-white/20 px-3 py-1 rounded-lg flex items-center gap-1.5 font-medium"><i class="fa-solid fa-clock"></i> Estimasi ±1.5 Menit/Soal</span>
+                    </div>
+                </div>
+                <div class="hidden md:block z-10">
+                    <i class="fa-solid fa-medal text-[120px] text-yellow-300 drop-shadow-lg opacity-90 animate-bounce"></i>
+                </div>
+                <!-- Decorative background shapes -->
+                <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-orange-400/20 rounded-full blur-2xl"></div>
+                <div class="absolute -left-10 -top-10 w-40 h-40 bg-yellow-300/20 rounded-full blur-2xl"></div>
+            </div>
+
+            <!-- Configuration Card -->
+            <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-xl space-y-8">
+                <div class="border-b border-gray-100 pb-4 text-center">
+                    <h3 class="text-2xl font-bold text-gray-800">Atur Sesi Latihanmu</h3>
+                    <p class="text-sm text-gray-500">Pilih Level, Mata Pelajaran, dan Jumlah Soal yang diinginkan</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Column 1: Level & Mapel Selection -->
+                    <div class="space-y-6">
+                        <!-- Level Selection -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-3 flex items-center gap-2">
+                                <span class="bg-blue-100 text-blue-600 w-6 h-6 rounded-full flex items-center justify-center text-xs">1</span>
+                                Pilih Tingkatan / Level Kelas
+                            </label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <!-- Level 2 -->
+                                <button type="button" onclick="selectLevel('level2')" id="btn-level2" class="level-btn p-4 rounded-2xl border-2 border-gray-200 hover:border-blue-500 hover:bg-blue-50/50 transition-all text-left flex items-start gap-3 group relative overflow-hidden">
+                                    <div class="bg-blue-100 text-blue-600 p-2.5 rounded-xl group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                                        <i class="fa-solid fa-layer-group text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-bold text-gray-800 text-base">LEVEL 2</div>
+                                        <div class="text-xs text-gray-500 font-medium">Kelas 3-4 SD</div>
+                                        <div class="text-[10px] bg-blue-100 text-blue-700 font-bold px-2 py-0.5 rounded-md mt-2 inline-block">25 Soal Sesi</div>
+                                    </div>
+                                    <div class="absolute right-3 top-3 text-blue-600 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+                                        <i class="fa-solid fa-circle-check text-xl"></i>
+                                    </div>
+                                </button>
+                                <!-- Level 3 -->
+                                <button type="button" onclick="selectLevel('level3')" id="btn-level3" class="level-btn p-4 rounded-2xl border-2 border-gray-200 hover:border-blue-500 hover:bg-blue-50/50 transition-all text-left flex items-start gap-3 group relative overflow-hidden">
+                                    <div class="bg-indigo-100 text-indigo-600 p-2.5 rounded-xl group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                                        <i class="fa-solid fa-cubes text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <div class="font-bold text-gray-800 text-base">LEVEL 3</div>
+                                        <div class="text-xs text-gray-500 font-medium">Kelas 5-6 SD</div>
+                                        <div class="text-[10px] bg-indigo-100 text-indigo-700 font-bold px-2 py-0.5 rounded-md mt-2 inline-block">25 Soal Sesi</div>
+                                    </div>
+                                    <div class="absolute right-3 top-3 text-indigo-600 opacity-0 group-[.selected]:opacity-100 transition-opacity">
+                                        <i class="fa-solid fa-circle-check text-xl"></i>
+                                    </div>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Subject Selection -->
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-3 flex items-center gap-2">
+                                <span class="bg-blue-100 text-blue-600 w-6 h-6 rounded-full flex items-center justify-center text-xs">2</span>
+                                Pilih Mata Pelajaran
+                            </label>
+                            <div class="grid grid-cols-1 gap-3">
+                                <!-- Matematika -->
+                                <button type="button" onclick="selectSubject('matematika')" id="btn-matematika" class="subject-btn p-3.5 rounded-xl border border-gray-200 hover:border-blue-400 text-left flex items-center justify-between group transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div class="bg-blue-100 text-blue-600 p-2 rounded-lg group-[.selected]:bg-blue-600 group-[.selected]:text-white">
+                                            <i class="fa-solid fa-calculator w-5 text-center"></i>
+                                        </div>
+                                        <div>
+                                            <span class="font-semibold text-gray-800 block text-sm">MATEMATIKA</span>
+                                            <span class="text-xs text-gray-400 font-medium">Konsep, hitungan, & logika matematika</span>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-circle-check text-blue-600 opacity-0 group-[.selected]:opacity-100 transition-opacity"></i>
+                                </button>
+                                <!-- Sains -->
+                                <button type="button" onclick="selectSubject('sains')" id="btn-sains" class="subject-btn p-3.5 rounded-xl border border-gray-200 hover:border-emerald-400 text-left flex items-center justify-between group transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div class="bg-emerald-100 text-emerald-600 p-2 rounded-lg group-[.selected]:bg-emerald-600 group-[.selected]:text-white">
+                                            <i class="fa-solid fa-flask w-5 text-center"></i>
+                                        </div>
+                                        <div>
+                                            <span class="font-semibold text-gray-800 block text-sm">SAINS / IPA</span>
+                                            <span class="text-xs text-gray-400 font-medium">Makhluk hidup, bumi antariksa, & fisika dasar</span>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-circle-check text-emerald-600 opacity-0 group-[.selected]:opacity-100 transition-opacity"></i>
+                                </button>
+                                <!-- Bahasa Inggris -->
+                                <button type="button" onclick="selectSubject('inggris')" id="btn-inggris" class="subject-btn p-3.5 rounded-xl border border-gray-200 hover:border-orange-400 text-left flex items-center justify-between group transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div class="bg-orange-100 text-orange-600 p-2 rounded-lg group-[.selected]:bg-orange-600 group-[.selected]:text-white">
+                                            <i class="fa-solid fa-language w-5 text-center"></i>
+                                        </div>
+                                        <div>
+                                            <span class="font-semibold text-gray-800 block text-sm">BAHASA INGGRIS</span>
+                                            <span class="text-xs text-gray-400 font-medium">Vocabulary, grammar, & reading comprehension</span>
+                                        </div>
+                                    </div>
+                                    <i class="fa-solid fa-circle-check text-orange-600 opacity-0 group-[.selected]:opacity-100 transition-opacity"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Information & Kisi-Kisi Preview -->
+                    <div class="bg-gray-50 rounded-2xl p-6 border border-gray-200/60 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-3 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-info text-blue-500"></i>
+                                Kisi-Kisi Materi Terpilih
+                            </h4>
+                            
+                            <!-- Dynamic Kisi-kisi list based on selection -->
+                            <div id="kisi-kisi-box" class="space-y-4">
+                                <p class="text-sm text-gray-500 italic">Silakan pilih Tingkat dan Mata Pelajaran terlebih dahulu untuk melihat ringkasan kisi-kisi materi.</p>
+                            </div>
+                        </div>
+
+                        <!-- Sesi Setting: Soal Count -->
+                        <div class="mt-6 pt-6 border-t border-gray-200">
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Jumlah Soal per Latihan</label>
+                            <div class="flex gap-3">
+                                <button onclick="setQuestionsCount(10)" id="btn-q10" class="q-count-btn flex-1 py-2 rounded-lg border border-gray-300 font-semibold text-sm hover:border-blue-500 transition-colors selected">10 Soal</button>
+                                <button onclick="setQuestionsCount(20)" id="btn-q20" class="q-count-btn flex-1 py-2 rounded-lg border border-gray-300 font-semibold text-sm hover:border-blue-500 transition-colors">20 Soal</button>
+                                <button onclick="setQuestionsCount(25)" id="btn-q25" class="q-count-btn flex-1 py-2 rounded-lg border border-gray-300 font-semibold text-sm hover:border-blue-500 transition-colors">25 Soal</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Button -->
+                <div class="text-center pt-2">
+                    <button type="button" onclick="startQuiz()" id="btn-start" class="w-full sm:w-auto bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-lg px-12 py-4 rounded-2xl shadow-xl hover:shadow-2xl hover:-translate-y-0.5 transition-all inline-flex items-center justify-center gap-3">
+                        Mulai Latihan Sekarang
+                        <i class="fa-solid fa-play"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- STEP 2: Quiz Panel (Active Session) -->
+        <div id="quiz-panel" class="hidden space-y-6">
+            <!-- Session Stats & Info -->
+            <div class="flex flex-col sm:flex-row justify-between items-center bg-white px-6 py-4 rounded-2xl shadow-md border border-gray-100 gap-4">
+                <div class="flex items-center gap-3">
+                    <div class="bg-blue-100 text-blue-600 p-2.5 rounded-xl font-bold text-sm" id="quiz-badge">
+                        Level 2 - MTK
+                    </div>
+                    <div>
+                        <div class="text-xs text-gray-400 font-medium">Sedang Berlangsung</div>
+                        <div class="font-bold text-gray-800" id="progress-text">Soal 1 dari 10</div>
+                    </div>
+                </div>
+                <!-- Progress Bar -->
+                <div class="w-full sm:w-48 bg-gray-200 h-2 rounded-full overflow-hidden">
+                    <div id="progress-bar" class="bg-blue-600 h-full transition-all duration-300" style="width: 10%"></div>
+                </div>
+                <!-- Timer -->
+                <div class="flex items-center gap-2 bg-amber-50 text-amber-700 px-4 py-1.5 rounded-full border border-amber-200 text-sm font-semibold">
+                    <i class="fa-solid fa-clock animate-pulse"></i>
+                    <span id="quiz-timer">00:00</span>
+                </div>
+            </div>
+
+            <!-- Quiz Main Body Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Question & Options Block -->
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-lg space-y-6 border border-gray-100">
+                        <!-- Question Text -->
+                        <div class="space-y-2">
+                            <span class="text-xs font-bold text-blue-600 uppercase tracking-widest" id="question-category">Kategori Soal</span>
+                            <div class="text-lg sm:text-xl font-bold text-gray-800 leading-relaxed" id="question-text">
+                                Pertanyaan akan dimuat di sini...
+                            </div>
+                        </div>
+
+                        <!-- Options Container -->
+                        <div class="grid grid-cols-1 gap-3.5" id="options-container">
+                            <!-- Options will be generated here -->
+                        </div>
+
+                        <!-- Feedback / Pembahasan Area -->
+                        <div id="feedback-area" class="hidden p-4 rounded-xl space-y-2">
+                            <div class="flex items-center gap-2 font-bold text-base" id="feedback-status">
+                                <!-- Benar / Salah Icon & Text -->
+                            </div>
+                            <p class="text-sm" id="feedback-explanation">Penjelasan pengerjaan soal akan diletakkan di sini.</p>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Controls inside Quiz -->
+                    <div class="flex justify-between items-center">
+                        <button onclick="quitQuizPrompt()" class="text-gray-400 hover:text-red-500 font-medium text-sm flex items-center gap-1.5 py-2 px-4 rounded-lg hover:bg-gray-100 transition-colors">
+                            <i class="fa-solid fa-arrow-left-long"></i>
+                            Keluar Latihan
+                        </button>
+                        <button id="btn-next" onclick="submitOrNext()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md flex items-center gap-2 transition-all">
+                            <span>Periksa</span>
+                            <i class="fa-solid fa-arrow-right" id="btn-next-icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar / Navigation Grid Soal -->
+                <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 h-fit space-y-6">
+                    <h4 class="font-bold text-gray-800 text-base border-b border-gray-100 pb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-grip text-blue-500"></i>
+                        Navigasi Soal
+                    </h4>
+                    <div class="grid grid-cols-5 gap-2" id="nav-grid">
+                        <!-- Navigation boxes (1, 2, 3...) -->
+                    </div>
+                    <div class="text-xs text-gray-400 space-y-1.5 pt-2 border-t border-gray-50">
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-blue-100 border border-blue-300 inline-block"></span>
+                            <span>Soal Sedang Dikerjakan</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-emerald-100 border border-emerald-300 inline-block"></span>
+                            <span>Jawaban Benar</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="w-3.5 h-3.5 rounded bg-red-100 border border-red-300 inline-block"></span>
+                            <span>Jawaban Salah / Terlewati</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- STEP 3: Results Panel -->
+        <div id="results-panel" class="hidden space-y-8 max-w-3xl mx-auto">
+            <div class="glass-card rounded-3xl p-8 shadow-xl text-center space-y-6 border border-gray-100 relative overflow-hidden">
+                <!-- Confetti background / decoration -->
+                <div class="absolute -left-10 -top-10 text-yellow-300/20 text-8xl transform -rotate-12"><i class="fa-solid fa-award"></i></div>
+                <div class="absolute -right-10 -bottom-10 text-blue-500/10 text-8xl"><i class="fa-solid fa-trophy"></i></div>
+
+                <div class="space-y-3 z-10 relative">
+                    <div class="inline-block p-4 rounded-full bg-yellow-100 text-yellow-500 shadow-md mb-2">
+                        <i class="fa-solid fa-trophy text-5xl"></i>
+                    </div>
+                    <h2 class="text-3xl font-extrabold text-gray-800">Latihan Selesai!</h2>
+                    <p class="text-sm text-gray-500 max-w-md mx-auto" id="result-intro-msg">Kamu telah menyelesaikan pengerjaan soal latihan seleksi Lomba Tingkat Kabupaten.</p>
+                </div>
+
+                <!-- Stats Badges Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto pt-4">
+                    <div class="bg-blue-50/50 border border-blue-100 rounded-2xl p-4 text-center">
+                        <div class="text-xs text-blue-600 font-semibold mb-1">SKOR AKHIR</div>
+                        <div class="text-3xl font-black text-blue-700" id="res-score">100</div>
+                    </div>
+                    <div class="bg-emerald-50/50 border border-emerald-100 rounded-2xl p-4 text-center">
+                        <div class="text-xs text-emerald-600 font-semibold mb-1">BENAR</div>
+                        <div class="text-3xl font-black text-emerald-700" id="res-correct">10</div>
+                    </div>
+                    <div class="bg-red-50/50 border border-red-100 rounded-2xl p-4 text-center">
+                        <div class="text-xs text-red-600 font-semibold mb-1">SALAH</div>
+                        <div class="text-3xl font-black text-red-700" id="res-wrong">0</div>
+                    </div>
+                    <div class="bg-amber-50/50 border border-amber-100 rounded-2xl p-4 text-center">
+                        <div class="text-xs text-amber-600 font-semibold mb-1">WAKTU</div>
+                        <div class="text-xl font-black text-amber-700 pt-1" id="res-time">02:30</div>
+                    </div>
+                </div>
+
+                <!-- Evaluative Message Box -->
+                <div id="result-feedback-box" class="p-5 rounded-2xl max-w-xl mx-auto text-sm font-semibold">
+                    Luar biasa! Pertahankan prestasimu untuk melangkah ke tingkat berikutnya.
+                </div>
+
+                <!-- Action Buttons on Result -->
+                <div class="flex flex-col sm:flex-row justify-center gap-3 pt-4">
+                    <button onclick="restartWithSameSettings()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md flex items-center justify-center gap-2 transition-colors">
+                        <i class="fa-solid fa-rotate-right"></i>
+                        Ulang Latihan (Soal Baru)
+                    </button>
+                    <button onclick="backToMenu()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold py-3 px-8 rounded-xl flex items-center justify-center gap-2 transition-colors">
+                        <i class="fa-solid fa-home"></i>
+                        Menu Utama
+                    </button>
+                </div>
+            </div>
+
+            <!-- Review Ringkasan Jawaban -->
+            <div class="bg-white rounded-3xl p-6 shadow-lg border border-gray-100 space-y-4">
+                <h3 class="font-bold text-gray-800 text-lg border-b border-gray-100 pb-3">Evaluasi Jawaban Kamu</h3>
+                <div class="divide-y divide-gray-100" id="result-summary-list">
+                    <!-- Dynamic details are populated here -->
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Custom Modal Confirm Exit -->
+    <div id="confirm-modal" class="hidden fixed inset-0 bg-black/50 z-[100] flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl p-6 max-w-sm w-full space-y-4 shadow-2xl">
+            <h3 class="font-bold text-lg text-gray-800">Keluar Sesi Latihan?</h3>
+            <p class="text-sm text-gray-500">Kemajuan latihan saat ini tidak akan disimpan. Yakin ingin keluar?</p>
+            <div class="flex justify-end gap-3 pt-2">
+                <button onclick="closeExitModal()" class="px-4 py-2 rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-700 text-sm font-semibold transition-colors">Batal</button>
+                <button onclick="confirmQuit()" class="px-4 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition-colors">Ya, Keluar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-6 mt-12">
+        <div class="max-w-6xl mx-auto px-6 text-center text-xs text-gray-400 space-y-2">
+            <div class="flex justify-center gap-6 text-gray-500 font-medium mb-2">
+                <span>Belajar Terarah</span>
+                <span>•</span>
+                <span>Berlatih Konsisten</span>
+                <span>•</span>
+                <span>Raih Hasil Terbaik</span>
+            </div>
+            <p>© 2026 Lomba Mapel SD Tingkat Kabupaten. Dibuat sesuai Kisi-Kisi Materi Inti.</p>
+        </div>
+    </footer>
+
+    <!-- Quiz Engine Script -->
+    <script>
+        // --- DATA BANK SOAL KISI-KISI ---
+        // Penulisan rumus dalam teks menggunakan standard plain math agar mudah dibaca oleh siswa SD
+
+        // KISI-KISI MATERI UNTUK BOX INFORMASI
+        const kisiKisiInfo = {
+            level2: {
+                matematika: [
+                    "Perkalian & pembagian bilangan cacah",
+                    "Pecahan biasa dasar",
+                    "Prioritas operasi hitung (Kabataku)",
+                    "Konversi waktu: lustrum, windu, abad, tahun",
+                    "Konversi berat & panjang standar",
+                    "Jual-beli & perhitungan diskon",
+                    "Perhitungan selisih waktu"
+                ],
+                sains: [
+                    "Rantai makanan ekosistem sekitar",
+                    "Perkembangbiakan vegetatif buatan",
+                    "Proses Fotosintesis",
+                    "Sifat-sifat benda padat, cair, & gas",
+                    "Zat gizi & penyakit kekurangan gizi",
+                    "Gerhana bulan & matahari",
+                    "Erosi & pencegahannya, Adaptasi makhluk hidup",
+                    "Hewan vertebrata & invertebrata"
+                ],
+                inggris: [
+                    "Jumbled words (Menyusun kalimat)",
+                    "Membaca dialog & percakapan sehari-hari",
+                    "Nama-nama ruangan di dalam rumah",
+                    "Nama hari & penerjemahan kalimat sederhana",
+                    "Bagian tubuh (Parts of the body)",
+                    "Penggunaan To Be (am, is, are)",
+                    "Simple Present Tense dasar",
+                    "Preposisi tempat (in, on, under, behind, dll)"
+                ]
+            },
+            level3: {
+                matematika: [
+                    "FPB & KPK bilangan bulat",
+                    "Perbandingan nilai & Skala peta",
+                    "Rumus Kecepatan - Jarak - Waktu (v = s/t)",
+                    "Sifat Lingkaran, Tabung, & Balok",
+                    "Akar kuadrat & Sudut jam dinding",
+                    "Persentase untung & rugi",
+                    "Rumus luas & volume: Lingkaran, Tabung, Balok"
+                ],
+                sains: [
+                    "Lapisan atmosfer bumi & cirinya",
+                    "Pelapukan biologi, fisika, & kimia",
+                    "Reaksi fotosintesis & faktornya",
+                    "Pemuaian & penyusutan zat",
+                    "Tekanan zat cair & udara",
+                    "Bunyi, rambat, & frekuensi",
+                    "Biogenesis (Percobaan Redi & Pasteur)",
+                    "Binomial nomenklatur & Genetika dasar",
+                    "Lumut vs paku, Adaptasi fisiologi/tingkah laku"
+                ],
+                inggris: [
+                    "Sapaan formal & informal (Greetings)",
+                    "Memperkenalkan diri & orang lain",
+                    "Hobi, profesi, & musim-musim di dunia",
+                    "Membaca waktu (quarter past/to, half past)",
+                    "Reading comprehension (Pemahaman bacaan)",
+                    "Kosakata tingkat lanjut (Vocabulary)"
+                ]
+            }
+        };
+
+        // BANK DATA PERTANYAAN KHUSUS UNTUK SOAL STATIS (SAINS & BHS INGGRIS)
+        // Dan pola generator untuk soal Matematika
+        const staticQuestions = {
+            level2: {
+                sains: [
+                    {
+                        q: "Di dalam ekosistem sawah, jika populasi katak menurun drastis karena diburu oleh manusia, maka dampak langsung yang akan terjadi pada rantai makanan adalah...",
+                        a: ["Populasi belalang akan meningkat pesat", "Populasi padi akan meningkat pesat", "Populasi ular akan meningkat pesat", "Populasi elang akan bertambah banyak"],
+                        correct: 0,
+                        exp: "Katak memakan belalang. Jika katak berkurang, predator belalang berkurang sehingga populasi belalang akan melonjak naik."
+                    },
+                    {
+                        q: "Tumbuhan kunyit dan lengkuas berkembang biak secara vegetatif alami menggunakan...",
+                        a: ["Rizoma (akar tinggal)", "Geragih (stolon)", "Tunas adventif", "Umbi batang"],
+                        correct: 0,
+                        exp: "Kunyit, jahe, temulawak, dan lengkuas berkembang biak dengan batang yang tumbuh di dalam tanah yang disebut akar tinggal atau rizoma."
+                    },
+                    {
+                        q: "Gas yang dilepaskan oleh tumbuhan sebagai hasil akhir dari proses fotosintesis dan sangat dibutuhkan oleh manusia untuk bernapas adalah...",
+                        a: ["Oksigen (O2)", "Karbondioksida (CO2)", "Nitrogen (N)", "Uap Air (H2O)"],
+                        correct: 0,
+                        exp: "Fotosintesis membutuhkan Karbondioksida dan Air, lalu menghasilkan Karbohidrat dan Oksigen (O2)."
+                    },
+                    {
+                        q: "Seorang anak menderita gusi berdarah dan sariawan yang tidak kunjung sembuh. Berdasarkan gejalanya, anak tersebut mengalami penyakit kekurangan gizi (defisiensi)...",
+                        a: ["Vitamin C (Skorbut)", "Vitamin A (Xerophthalmia)", "Vitamin B1 (Beri-beri)", "Vitamin D (Riketsia)"],
+                        correct: 0,
+                        exp: "Kekurangan Vitamin C menyebabkan penyakit sariawan, gusi berdarah, dan pembuluh darah rapuh yang disebut skorbut."
+                    },
+                    {
+                        q: "Peristiwa alam di mana posisi Bulan terletak di antara Bumi dan Matahari dalam satu garis lurus dinamakan...",
+                        a: ["Gerhana Matahari", "Gerhana Bulan Total", "Gerhana Bulan Sebagian", "Fase Bulan Baru"],
+                        correct: 0,
+                        exp: "Saat Bulan berada di tengah-tengah antara Matahari dan Bumi, Bulan menghalangi cahaya matahari ke bumi sehingga terjadilah Gerhana Matahari."
+                    },
+                    {
+                        q: "Metode penghijauan kembali pada lahan atau hutan yang gundul untuk mencegah terjadinya erosi tanah disebut...",
+                        a: ["Reboisasi", "Terasering", "Irigasi", "Kultivasi"],
+                        correct: 0,
+                        exp: "Reboisasi adalah penanaman kembali hutan yang gundul sehingga akar-akar pohon dapat menahan struktur tanah dari kikisan air hujan (erosi)."
+                    },
+                    {
+                        q: "Manakah di antara kelompok hewan berikut yang semuanya tergolong ke dalam hewan avertebrata (tidak memiliki tulang belakang)?",
+                        a: ["Ubur-ubur, cacing, dan gurita", "Katak, ular, dan kadal", "Ikan mas, udang, dan kepiting", "Burung pipit, kelelawar, dan paus"],
+                        correct: 0,
+                        exp: "Ubur-ubur (coelenterata), cacing (annelida), dan gurita (mollusca) semuanya merupakan hewan tidak bertulang belakang (avertebrata/invertebrata)."
+                    },
+                    {
+                        q: "Bentuk adaptasi pohon jati saat menghadapi musim kemarau yang panjang adalah dengan cara...",
+                        a: ["Menggugurkan daunnya (meranggas)", "Menggulung daunnya", "Memiliki batang yang berongga", "Mengeringkan batangnya"],
+                        correct: 0,
+                        exp: "Pohon jati menggugurkan daunnya (meranggas) saat musim kemarau untuk mengurangi penguapan air."
+                    },
+                    {
+                        q: "Proses pembuatan tanaman baru dengan cara mengupas kulit batang, membungkusnya dengan tanah, dan membalutnya dengan sabut kelapa dinamakan...",
+                        a: ["Mencangkok", "Stek batang", "Okulasi", "Merunduk"],
+                        correct: 0,
+                        exp: "Mencangkok dilakukan dengan mengupas kulit cabang pohon berkayu lalu dibalut tanah agar tumbuh akar baru pada cabang tersebut."
+                    }
+                ],
+                inggris: [
+                    {
+                        q: "Rearrange these words into a good sentence: <br><b>'the - cat - sleeps - table - under - the'</b>",
+                        a: ["The cat sleeps under the table.", "Under the table sleeps the cat.", "The table sleeps under the cat.", "Cat the under the table sleeps."],
+                        correct: 0,
+                        exp: "Susunan subjek + predikat + keterangan tempat yang tepat adalah 'The cat (S) sleeps (V) under the table (K)'."
+                    },
+                    {
+                        q: "Ahmad: 'Where does your mother cook meals?' <br>Budi: 'She cooks meals in the ...'",
+                        a: ["kitchen", "bathroom", "living room", "bedroom"],
+                        correct: 0,
+                        exp: "Kitchen artinya dapur, tempat yang umum digunakan untuk memasak makanan."
+                    },
+                    {
+                        q: "Today is Wednesday. Tomorrow will be ...",
+                        a: ["Thursday", "Tuesday", "Friday", "Monday"],
+                        correct: 0,
+                        exp: "Hari ini adalah hari Rabu (Wednesday). Besok (tomorrow) adalah hari Kamis (Thursday)."
+                    },
+                    {
+                        q: "We use our ... to hear some beautiful music.",
+                        a: ["ears", "eyes", "nose", "tongue"],
+                        correct: 0,
+                        exp: "Ears artinya telinga, digunakan untuk mendengar (hear)."
+                    },
+                    {
+                        q: "Complete the sentence: <br><b>'My father and mother ... teachers at primary school.'</b>",
+                        a: ["are", "is", "am", "was"],
+                        correct: 0,
+                        exp: "Subjeknya jamak yaitu 'My father and mother' (They), sehingga To Be present yang sesuai adalah 'are'."
+                    },
+                    {
+                        q: "Choose the correct simple present sentence: <br><b>'She ... to school by bicycle every morning.'</b>",
+                        a: ["goes", "go", "going", "went"],
+                        correct: 0,
+                        exp: "Untuk subjek tunggal 'She' pada Simple Present Tense, kata kerja harus diakhiri dengan s/es (go + es = goes)."
+                    },
+                    {
+                        q: "Look at the picture description: <br>'The book is ... the schoolbag.' (buku berada di dalam tas sekolah)",
+                        a: ["inside (in)", "on", "under", "behind"],
+                        correct: 0,
+                        exp: "Preposisi 'in' atau 'inside' menunjukkan posisi benda berada di dalam."
+                    },
+                    {
+                        q: "Translate to Indonesian: <br><b>'My bedroom is always clean and tidy.'</b>",
+                        a: ["Kamar tidur saya selalu bersih dan rapi.", "Kamar mandi saya selalu bersih dan wangi.", "Rumah saya selalu indah dan bersih.", "Kamar tidur saya kadang-kadang rapi."],
+                        correct: 0,
+                        exp: "'Bedroom' = kamar tidur, 'clean' = bersih, 'tidy' = rapi."
+                    }
+                ]
+            },
+            level3: {
+                sains: [
+                    {
+                        q: "Lapisan atmosfer bumi yang berfungsi memantulkan gelombang radio dan tempat terjadinya ionisasi atom-atom adalah lapisan...",
+                        a: ["Ionosfer (Termosfer)", "Troposfer", "Stratosfer", "Mesosfer"],
+                        correct: 0,
+                        exp: "Lapisan termosfer/ionosfer mengandung ion-ion yang memantulkan sinyal gelombang radio kembali ke bumi."
+                    },
+                    {
+                        q: "Lumut kerak yang tumbuh di atas bebatuan lambat laun akan membuat batuan tersebut hancur pecah-pecah. Peristiwa ini termasuk bentuk pelapukan...",
+                        a: ["Biologi", "Fisika", "Kimia", "Geologi"],
+                        correct: 0,
+                        exp: "Pelapukan biologi atau organis disebabkan oleh aktivitas makhluk hidup seperti akar tumbuhan atau lumut kerak."
+                    },
+                    {
+                        q: "Mengapa kabel listrik di pinggir jalan dipasang agak kendur pada waktu siang hari?",
+                        a: ["Agar tidak putus saat menyusut pada malam hari yang dingin", "Agar menghemat biaya pemakaian kabel tembaga", "Agar arus listrik mengalir dengan lebih lancar", "Agar tidak tergesek angin kencang"],
+                        correct: 0,
+                        exp: "Logam menyusut pada suhu dingin (malam hari). Kabel dipasang kendur agar saat menyusut kabel tidak menegang kencang lalu putus."
+                    },
+                    {
+                        q: "Alat pengukur tekanan udara dalam ruang tertutup dinamakan...",
+                        a: ["Manometer", "Barometer", "Termometer", "Higrometer"],
+                        correct: 0,
+                        exp: "Manometer untuk mengukur tekanan gas ruang tertutup. Barometer untuk tekanan udara luar (atmosfer)."
+                    },
+                    {
+                        q: "Teori yang menyatakan bahwa makhluk hidup berasal dari benda mati secara spontan (Generatio Spontanea) dibantah oleh tokoh ilmuwan pendukung biogenesis melalui percobaan botol leher angsa, yaitu...",
+                        a: ["Louis Pasteur", "Francesco Redi", "Lazzaro Spallanzani", "Robert Hooke"],
+                        correct: 0,
+                        exp: "Louis Pasteur menggunakan labu leher angsa untuk membuktikan bahwa mikroba dalam air kaldu berasal dari udara, bukan terbentuk spontan."
+                    },
+                    {
+                        q: "Penulisan nama ilmiah padi menurut aturan tata nama ganda (Binomial Nomenklatur) yang paling tepat adalah...",
+                        a: ["<i>Oryza sativa</i>", "Oryza Sativa", "oryza sativa", "<i>oryza Sativa</i>"],
+                        correct: 0,
+                        exp: "Binomial Nomenklatur mengharuskan kata pertama (Genus) kapital, kata kedua (spesies) huruf kecil, serta dicetak miring atau digarisbawahi."
+                    },
+                    {
+                        q: "Hewan unta memiliki punuk di punggungnya yang berfungsi sebagai tempat penyimpanan cadangan berupa...",
+                        a: ["Lemak makanan", "Air minum", "Darah hangat", "Udara pernapasan"],
+                        correct: 0,
+                        exp: "Punuk unta menyimpan cadangan lemak. Lemak ini bisa diubah menjadi energi dan air saat bepergian jauh di gurun pasir."
+                    },
+                    {
+                        q: "Perbedaan utama antara tumbuhan lumut (Bryophyta) dengan tumbuhan paku (Pteridophyta) adalah...",
+                        a: ["Lumut belum memiliki pembuluh angkut sejati, paku sudah berikatan pembuluh sejati", "Lumut berkembang biak dengan spora, paku tidak", "Lumut memiliki akar tunggang, paku berakar serabut", "Lumut menyukai tempat basah, paku menyukai gurun"],
+                        correct: 0,
+                        exp: "Lumut termasuk tumbuhan tidak berpembuluh (atrakheophyta), sedangkan tumbuhan paku sudah memiliki pembuluh angkut xylem & floem sejati (trakheophyta)."
+                    },
+                    {
+                        q: "Benda tebal seperti kasur busa atau kain wol sengaja dipasang pada dinding studio musik karena berfungsi untuk...",
+                        a: ["Menyerap bunyi sehingga tidak terjadi gaung/gema", "Memantulkan bunyi agar suara terdengar merdu", "Menahan beban getaran dinding bangunan", "Meningkatkan suhu ruangan studio"],
+                        correct: 0,
+                        exp: "Bahan lunak berpori seperti busa dan wol berfungsi menyerap energi gelombang bunyi untuk mencegah pemantulan (gaung/gema)."
+                    }
+                ],
+                inggris: [
+                    {
+                        q: "Choose the correct greeting for a formal speech in front of a school headmaster in the morning:",
+                        a: ["Good morning, honorable headmaster.", "Hey, what's up, Headmaster!", "Hello there, buddy.", "Good night, dear headmaster."],
+                        correct: 0,
+                        exp: "Kata 'honorable' (yang terhormat) dan 'Good morning' merupakan sapaan yang formal dan sopan di lingkungan sekolah."
+                    },
+                    {
+                        q: "Jane: 'Hello, my name is Jane. I am a doctor. How do you do?' <br>Leo: '...'",
+                        a: ["How do you do? Nice to meet you.", "I am very fine, thank you.", "Good bye, Jane.", "Yes, I am a diligent doctor."],
+                        correct: 0,
+                        exp: "Ungkapan 'How do you do' dijawab kembali dengan ungkapan 'How do you do' saat pertama kali berkenalan."
+                    },
+                    {
+                        q: "An astronaut is a person whose job is to ...",
+                        a: ["travel and work in outer space", "design and build new sky buildings", "study weather patterns on Earth", "sail across oceans to catch big fish"],
+                        correct: 0,
+                        exp: "Astronaut (antariksawan) bertugas melakukan perjalanan dan meneliti di luar angkasa."
+                    },
+                    {
+                        q: "Look at the clock time: <br><b>'08:45'</b>. We can say this time as...",
+                        a: ["a quarter to nine", "a quarter past eight", "half past eight", "a quarter to eight"],
+                        correct: 0,
+                        exp: "Pukul 08:45 berarti kurang 15 menit menuju jam 9. Dalam bahasa Inggris disebut 'a quarter (seperempat) to (menuju) nine (sembilan)'."
+                    },
+                    {
+                        q: "Read the short text: <br><i>'Kangaroo is a unique mammal from Australia. It has a pouch on its belly to carry its baby, and it jumps using its strong hind legs.'</i><br>How does a kangaroo move?",
+                        a: ["By jumping with its hind legs.", "By crawling slowly.", "By swimming in water.", "By flying in the air."],
+                        correct: 0,
+                        exp: "Teks menyebutkan 'it jumps using its strong hind legs' (melompat dengan kaki belakang yang kuat)."
+                    },
+                    {
+                        q: "We go to a dentist when we have a bad ...",
+                        a: ["toothache", "headache", "stomachache", "cough"],
+                        correct: 0,
+                        exp: "Dentist adalah dokter gigi. Kita mengunjunginya jika terkena sakit gigi (toothache)."
+                    },
+                    {
+                        q: "In European countries, trees start to drop their leaves during ... season.",
+                        a: ["autumn", "spring", "summer", "winter"],
+                        correct: 0,
+                        exp: "Daun-daun berguguran (fall/drop) terjadi saat musim gugur (autumn)."
+                    },
+                    {
+                        q: "Identify the antonym of the underlined word: <br>'This math exam is so <u>difficult</u> that I cannot solve it.'",
+                        a: ["easy", "hard", "complicated", "simple"],
+                        correct: 0,
+                        exp: "Lawan kata (antonym) dari 'difficult' (sulit) adalah 'easy' (mudah)."
+                    }
+                ]
+            }
+        };
+
+        // --- MATH GENERATORS FOR DYNAMIC EXAMS ---
+        // Menghasilkan soal matematika bervariasi secara prosedural setiap kali di-generate!
+        const mathGenerators = {
+            level2: [
+                function() {
+                    // Perkalian & pembagian prioritas operasi
+                    const a = Math.floor(Math.random() * 8) + 6; // 6-13
+                    const b = Math.floor(Math.random() * 5) + 3; // 3-7
+                    const c = Math.floor(Math.random() * 20) + 10; // 10-29
+                    const ans = (a * b) - c;
+                    return {
+                        q: `Berapakah hasil akhir dari operasi hitung campuran berikut: <br><b class="text-xl">${a} × ${b} - ${c}</b>?`,
+                        a: [ans.toString(), (a * (b - c)).toString(), (ans + 10).toString(), (ans - 5).toString()],
+                        correct: 0,
+                        exp: `Sesuai aturan prioritas operasi (Kabataku), lakukan perkalian terlebih dahulu: <br>${a} × ${b} = ${a*b}. Baru dikurangi: ${a*b} - ${c} = ${ans}.`
+                    };
+                },
+                function() {
+                    // Pecahan biasa dasar senilai
+                    const n = Math.floor(Math.random() * 3) + 2; // pengali 2-4
+                    const pembilang = Math.floor(Math.random() * 4) + 1; // 1-4
+                    const penyebut = pembilang + Math.floor(Math.random() * 4) + 2; // penyebut > pembilang
+                    const p2 = pembilang * n;
+                    const p3 = penyebut * n;
+                    return {
+                        q: `Pecahan yang senilai dengan pecahan <b class="text-xl">${pembilang}/${penyebut}</b> adalah...`,
+                        a: [`${p2}/${p3}`, `${p2}/${p3+1}`, `${p2+1}/${p3}`, `${pembilang+1}/${penyebut+1}`],
+                        correct: 0,
+                        exp: `Pecahan senilai diperoleh dengan mengalikan pembilang dan penyebut dengan angka yang sama. <br>(${pembilang} × ${n}) / (${penyebut} × ${n}) = ${p2}/${p3}.`
+                    };
+                },
+                function() {
+                    // Konversi waktu: Windu, Lustrum, Tahun
+                    const windu = Math.floor(Math.random() * 3) + 2; // 2-4 windu
+                    const lustrum = Math.floor(Math.random() * 4) + 2; // 2-5 lustrum
+                    // 1 windu = 8 thn, 1 lustrum = 5 thn
+                    const ans = (windu * 8) + (lustrum * 5);
+                    return {
+                        q: `Ibu membeli rumah baru selama <b class="text-lg">${windu} windu</b> dan merenovasinya selama <b class="text-lg">${lustrum} lustrum</b>. Berapa tahunkah total waktu tersebut?`,
+                        a: [`${ans} tahun`, `${ans-4} tahun`, `${ans+6} tahun`, `${windu*5 + lustrum*8} tahun`],
+                        correct: 0,
+                        exp: `Ingat: 1 Windu = 8 tahun, dan 1 Lustrum = 5 tahun. <br> Total tahun = (${windu} × 8) + (${lustrum} × 5) = ${windu*8} + ${lustrum*5} = ${ans} tahun.`
+                    };
+                },
+                function() {
+                    // Jual beli diskon
+                    const hargaOriginal = (Math.floor(Math.random() * 6) + 5) * 20000; // 100.000 s/d 200.000
+                    const diskonPersen = 10 * (Math.floor(Math.random() * 3) + 1); // 10%, 20%, 30%
+                    const diskonRupiah = (hargaOriginal * diskonPersen) / 100;
+                    const hargaAkhir = hargaOriginal - diskonRupiah;
+                    return {
+                        q: `Sebuah sepatu anak seharga <b class="text-lg">Rp ${hargaOriginal.toLocaleString('id-ID')}</b> sedang mendapatkan diskon cuci gudang sebesar <b class="text-lg">${diskonPersen}%</b>. Berapakah harga sepatu setelah dipotong diskon?`,
+                        a: [`Rp ${hargaAkhir.toLocaleString('id-ID')}`, `Rp ${(hargaOriginal - diskonRupiah/2).toLocaleString('id-ID')}`, `Rp ${diskonRupiah.toLocaleString('id-ID')}`, `Rp ${(hargaOriginal + diskonRupiah).toLocaleString('id-ID')}`],
+                        correct: 0,
+                        exp: `Besar potongan diskon = ${diskonPersen}% × Rp ${hargaOriginal.toLocaleString('id-ID')} = Rp ${diskonRupiah.toLocaleString('id-ID')}. <br>Harga bayar = Rp ${hargaOriginal.toLocaleString('id-ID')} - Rp ${diskonRupiah.toLocaleString('id-ID')} = Rp ${hargaAkhir.toLocaleString('id-ID')}.`
+                    };
+                },
+                function() {
+                    // Konversi Satuan Berat / Panjang
+                    const kg = Math.floor(Math.random() * 4) + 3; // 3-6 kg
+                    const ons = (Math.floor(Math.random() * 4) + 1) * 10; // 10, 20, 30, 40 ons
+                    // 1 kg = 10 ons = 1000 gram. ons ke gram = *100
+                    const ansG = (kg * 1000) + (ons * 100);
+                    return {
+                        q: `Kakak membeli <b class="text-lg">${kg} kg</b> tepung terigu dan <b class="text-lg">${ons} ons</b> gula pasir halus. Berapakah berat total belanjaan Kakak jika dinyatakan dalam satuan <b>gram</b>?`,
+                        a: [`${ansG.toLocaleString('id-ID')} gram`, `${(ansG - 500).toLocaleString('id-ID')} gram`, `${(kg*100 + ons*10).toLocaleString('id-ID')} gram`, `${(ansG + 1000).toLocaleString('id-ID')} gram`],
+                        correct: 0,
+                        exp: `Ingat: 1 kg = 1.000 gram, dan 1 ons (hektogram) = 100 gram. <br>Total gram = (${kg} × 1.000) + (${ons} × 100) = ${kg*1000} + ${ons*100} = ${ansG} gram.`
+                    };
+                }
+            ],
+            level3: [
+                function() {
+                    // FPB & KPK
+                    const fpb = Math.floor(Math.random() * 3) + 4; // FPB: 4, 5, 6
+                    const m1 = Math.floor(Math.random() * 2) + 2; // Pengali 1: 2, 3
+                    let m2 = Math.floor(Math.random() * 2) + 4; // Pengali 2: 4, 5
+                    const bil1 = fpb * m1;
+                    const bil2 = fpb * m2;
+                    // KPK = fpb * m1 * m2
+                    const kpk = fpb * m1 * m2;
+                    return {
+                        q: `Tentukan nilai Kelipatan Persekutuan Terkecil (KPK) dari dua buah bilangan yaitu <b class="text-xl">${bil1}</b> dan <b class="text-xl">${bil2}</b>!`,
+                        a: [kpk.toString(), fpb.toString(), (kpk * 2).toString(), (kpk - bil1).toString()],
+                        correct: 0,
+                        exp: `Faktorisasi prima dari ${bil1} dan ${bil2} memberikan FPB = ${fpb}. Kelipatan persekutuan terkecil (KPK) yang memuat faktor prima terbesar kedua bilangan adalah ${kpk}.`
+                    };
+                },
+                function() {
+                    // Jarak Kecepatan Waktu
+                    const kecepatan = (Math.floor(Math.random() * 3) + 6) * 10; // 60, 70, 80 km/jam
+                    const waktu = Math.floor(Math.random() * 2) + 2; // 2 atau 3 jam
+                    const jarak = kecepatan * waktu;
+                    return {
+                        q: `Sebuah bus melaju kencang dari Kota A ke Kota B dengan kecepatan rata-rata <b class="text-lg">${kecepatan} km/jam</b>. Jika bus tersebut tiba dalam waktu <b class="text-lg">${waktu} jam</b>, berapakah jarak antara kedua kota tersebut?`,
+                        a: [`${jarak} km`, `${jarak + 20} km`, `${kecepatan + waktu} km`, `${(kecepatan/waktu).toFixed(1)} km`],
+                        correct: 0,
+                        exp: `Rumus Jarak (s) = Kecepatan (v) × Waktu (t). <br> s = ${kecepatan} km/jam × ${waktu} jam = ${jarak} km.`
+                    };
+                },
+                function() {
+                    // Skala Peta
+                    const s2 = (Math.floor(Math.random() * 4) + 2) * 100000; // Skala 200rb, 300rb, 400rb, 500rb
+                    const jp = Math.floor(Math.random() * 5) + 3; // Jarak peta 3-7 cm
+                    const jsKm = (jp * s2) / 100000;
+                    return {
+                        q: `Jarak antara kota X dan kota Y pada peta berskala <b class="text-lg">1 : ${s2.toLocaleString('id-ID')}</b> adalah <b class="text-lg">${jp} cm</b>. Berapakah jarak sebenarnya antara kedua kota tersebut dalam satuan <b>km</b>?`,
+                        a: [`${jsKm} km`, `${jsKm * 10} km`, `${(jp + s2/100000).toFixed(0)} km`, `${(jsKm / 2).toFixed(1)} km`],
+                        correct: 0,
+                        exp: `Jarak Sebenarnya (JS) = Jarak Peta (JP) × Penyebut Skala. <br> JS = ${jp} cm × ${s2.toLocaleString('id-ID')} = ${(jp*s2).toLocaleString('id-ID')} cm. <br>Ubah cm ke km (bagi 100.000) = ${jsKm} km.`
+                    };
+                },
+                function() {
+                    // Sudut Jam Dinding
+                    const jam = Math.floor(Math.random() * 4) + 2; // Jam 2, 3, 4, 5 tepat
+                    const sudut = jam * 30;
+                    return {
+                        q: `Berapakah besar sudut terkecil yang dibentuk oleh kedua jarum jam dinding saat menunjukkan tepat pukul <b class="text-xl">0${jam}.00</b>?`,
+                        a: [`${sudut}°`, `${sudut + 15}°`, `${sudut * 2}°`, `90°`],
+                        correct: 0,
+                        exp: `Setiap pergeseran 1 angka pada jam bernilai sudut sebesar 30° (360° / 12 angka). <br>Pada pukul 0${jam}.00, jarak jarum pendek dan panjang adalah ${jam} angka. Maka sudut = ${jam} × 30° = ${sudut}°.`
+                    };
+                },
+                function() {
+                    // Volume Balok
+                    const p = Math.floor(Math.random() * 3) + 8; // p: 8, 9, 10
+                    const l = Math.floor(Math.random() * 2) + 5; // l: 5, 6
+                    const t = Math.floor(Math.random() * 3) + 3; // t: 3, 4, 5
+                    const vol = p * l * t;
+                    return {
+                        q: `Sebuah bak mandi berbentuk balok memiliki ukuran panjang <b class="text-lg">${p} dm</b>, lebar <b class="text-lg">${l} dm</b>, dan tinggi <b class="text-lg">${t} dm</b>. Volume air maksimal yang dapat ditampung bak tersebut adalah...`,
+                        a: [`${vol} liter`, `${vol * 10} liter`, `${p + l + t} liter`, `${(p * l) + t} liter`],
+                        correct: 0,
+                        exp: `Rumus Volume Balok = p × l × t. <br> V = ${p} dm × ${l} dm × ${t} dm = ${vol} dm³ (atau setara dengan ${vol} liter karena 1 dm³ = 1 liter).`
+                    };
+                }
+            ]
+        };
+
+
+        // --- STATE MANAGEMENT ---
+        let currentLevel = '';
+        let currentSubject = '';
+        let numQuestionsToSet = 10;
+        let activeQuestions = [];
+        let currentQuestionIndex = 0;
+        let selectedOptionIndex = null;
+        let isAnswerSubmitted = false;
+        let quizTimerInterval = null;
+        let timeElapsedSeconds = 0;
+        let userAnswersTrack = []; // Menyimpan log jawaban user: { questionIndex, userChoice, isCorrect }
+
+        // --- INTERACTIVE UI FLOW ---
+
+        // Fungsi pemilihan level
+        function selectLevel(level) {
+            currentLevel = level;
+            
+            // Atur styling tombol terpilih
+            document.querySelectorAll('.level-btn').forEach(btn => {
+                btn.classList.remove('border-blue-600', 'bg-blue-50/50', 'selected');
+            });
+            const selectedBtn = document.getElementById(`btn-${level}`);
+            selectedBtn.classList.add('border-blue-600', 'bg-blue-50/50', 'selected');
+            
+            updateKisiKisiBox();
+        }
+
+        // Fungsi pemilihan mata pelajaran
+        function selectSubject(sub) {
+            currentSubject = sub;
+
+            // Atur styling tombol terpilih
+            document.querySelectorAll('.subject-btn').forEach(btn => {
+                btn.classList.remove('border-blue-600', 'bg-blue-50/30', 'selected');
+            });
+            const selectedBtn = document.getElementById(`btn-${sub}`);
+            
+            // Sesuaikan warna border sesuai subject
+            let colorClass = 'border-blue-600';
+            if (sub === 'sains') colorClass = 'border-emerald-600';
+            if (sub === 'inggris') colorClass = 'border-orange-600';
+            
+            selectedBtn.classList.add(colorClass, 'bg-blue-50/30', 'selected');
+
+            updateKisiKisiBox();
+        }
+
+        // Memperbarui ringkasan kisi-kisi di panel kanan
+        function updateKisiKisiBox() {
+            const box = document.getElementById('kisi-kisi-box');
+            if (!currentLevel || !currentSubject) {
+                box.innerHTML = '<p class="text-sm text-gray-500 italic">Silakan pilih Tingkat dan Mata Pelajaran terlebih dahulu untuk melihat ringkasan kisi-kisi materi.</p>';
+                return;
+            }
+
+            const list = kisiKisiInfo[currentLevel][currentSubject];
+            let listHtml = `<div class="bg-white p-3 rounded-xl border border-gray-100 shadow-sm mb-2">
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-700 uppercase">
+                    ${currentLevel.toUpperCase()} - ${currentSubject.toUpperCase()}
+                </span>
+            </div>
+            <ul class="space-y-1.5 text-xs text-gray-600 font-medium pl-1">`;
+            
+            list.forEach(item => {
+                listHtml += `<li class="flex items-start gap-2">
+                    <i class="fa-solid fa-square-poll-vertical text-blue-500 mt-0.5"></i>
+                    <span>${item}</span>
+                </li>`;
+            });
+            listHtml += `</ul>`;
+            box.innerHTML = listHtml;
+        }
+
+        // Mengatur jumlah soal per sesi
+        function setQuestionsCount(count) {
+            numQuestionsToSet = count;
+            document.querySelectorAll('.q-count-btn').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'border-blue-600', 'selected');
+            });
+            document.getElementById(`btn-q${count}`).classList.add('bg-blue-600', 'text-white', 'border-blue-600', 'selected');
+        }
+
+        // Mulai kuis
+        function startQuiz() {
+            if (!currentLevel) {
+                showToast("Silakan pilih Tingkat / Level terlebih dahulu!", "warning");
+                return;
+            }
+            if (!currentSubject) {
+                showToast("Silakan pilih Mata Pelajaran terlebih dahulu!", "warning");
+                return;
+            }
+
+            // Generate/Persiapkan Soal Acak
+            generateQuizQuestions();
+
+            // Sembunyikan setup & Tampilkan quiz panel
+            document.getElementById('setup-panel').classList.add('hidden');
+            document.getElementById('quiz-panel').classList.remove('hidden');
+            document.getElementById('results-panel').classList.add('hidden');
+
+            // Set Meta Sesi
+            let badgeText = '';
+            let badgeColor = '';
+            if (currentSubject === 'matematika') {
+                badgeText = `MTK - ${currentLevel.toUpperCase()}`;
+                badgeColor = 'bg-blue-100 text-blue-700';
+            } else if (currentSubject === 'sains') {
+                badgeText = `SAINS - ${currentLevel.toUpperCase()}`;
+                badgeColor = 'bg-emerald-100 text-emerald-700';
+            } else {
+                badgeText = `B.ING - ${currentLevel.toUpperCase()}`;
+                badgeColor = 'bg-orange-100 text-orange-700';
+            }
+            
+            const badge = document.getElementById('quiz-badge');
+            badge.className = `p-2.5 rounded-xl font-bold text-xs uppercase ${badgeColor}`;
+            badge.innerText = badgeText;
+
+            // Reset Sesi Variabel
+            currentQuestionIndex = 0;
+            isAnswerSubmitted = false;
+            selectedOptionIndex = null;
+            userAnswersTrack = [];
+            timeElapsedSeconds = 0;
+
+            // Memulai Timer Sesi
+            startTimer();
+
+            // Load Soal Pertama
+            loadQuestion(0);
+            
+            // Build Navigasi Grid Samping
+            buildNavigationGrid();
+        }
+
+        // Merakit kombinasi pertanyaan acak & dinamis
+        function generateQuizQuestions() {
+            activeQuestions = [];
+            
+            if (currentSubject === 'matematika') {
+                // Gunakan kombinasi generator matematika berulang sesuai jumlah target soal
+                const generators = mathGenerators[currentLevel];
+                for (let i = 0; i < numQuestionsToSet; i++) {
+                    // Pilih generator acak
+                    const randomGen = generators[Math.floor(Math.random() * generators.length)];
+                    const generatedQuestion = randomGen();
+                    
+                    // Lakukan pengacakan pilihan jawaban agar posisi jawaban benar (indeks 0 awal) teracak secara aman
+                    const prepared = shuffleOptions(generatedQuestion);
+                    prepared.category = "Penalaran Matematika SD";
+                    activeQuestions.push(prepared);
+                }
+            } else {
+                // Untuk Sains & Bahasa Inggris, ambil dari bank soal statis lalu acak
+                const originalPool = [...staticQuestions[currentLevel][currentSubject]];
+                
+                // Acak urutan bank soal secara dinamis
+                const shuffledPool = originalPool.sort(() => Math.random() - 0.5);
+                
+                // Ambil sejumlah soal yang diinginkan
+                for (let i = 0; i < numQuestionsToSet; i++) {
+                    // Jika target melebihi bank soal, ulangi bank soal secara acak agar bervariasi
+                    const sourceQuestion = shuffledPool[i % shuffledPool.length];
+                    const copiedQuestion = JSON.parse(JSON.stringify(sourceQuestion));
+                    const prepared = shuffleOptions(copiedQuestion);
+                    prepared.category = currentSubject === 'sains' ? "Sains Terpadu SD" : "Grammar & Vocab";
+                    activeQuestions.push(prepared);
+                }
+            }
+        }
+
+        // Pengacakan opsi jawaban tanpa merusak pelacakan jawaban benar
+        function shuffleOptions(questionObj) {
+            const originalOptions = [...questionObj.a];
+            const correctText = originalOptions[questionObj.correct];
+            
+            // Lakukan pengacakan acak murni
+            const shuffledOptions = originalOptions.sort(() => Math.random() - 0.5);
+            const newCorrectIndex = shuffledOptions.indexOf(correctText);
+            
+            return {
+                q: questionObj.q,
+                a: shuffledOptions,
+                correct: newCorrectIndex,
+                exp: questionObj.exp
+            };
+        }
+
+        // Memuat visual pertanyaan ke layar
+        function loadQuestion(index) {
+            currentQuestionIndex = index;
+            const questionData = activeQuestions[index];
+            selectedOptionIndex = null;
+            isAnswerSubmitted = false;
+
+            // Set Kategori & Pertanyaan
+            document.getElementById('question-category').innerText = questionData.category || "Soal Seleksi";
+            document.getElementById('question-text').innerHTML = `${index + 1}. ${questionData.q}`;
+
+            // Reset Visual Feedback box
+            const feedbackArea = document.getElementById('feedback-area');
+            feedbackArea.classList.add('hidden');
+
+            // Render opsi-opsi jawaban
+            const optionsContainer = document.getElementById('options-container');
+            optionsContainer.innerHTML = '';
+
+            questionData.a.forEach((option, oIdx) => {
+                const charLabel = String.fromCharCode(65 + oIdx); // A, B, C, D
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.id = `opt-${oIdx}`;
+                button.onclick = () => selectOption(oIdx);
+                button.className = "w-full text-left p-4 rounded-xl border-2 border-gray-100 hover:border-blue-400 hover:bg-blue-50/20 transition-all flex items-center gap-3 group relative cursor-pointer";
+                button.innerHTML = `
+                    <div class="bg-gray-100 text-gray-700 w-8 h-8 rounded-lg font-bold text-sm flex items-center justify-center transition-colors group-hover:bg-blue-100 group-hover:text-blue-600 shrink-0" id="opt-lbl-${oIdx}">
+                        ${charLabel}
+                    </div>
+                    <div class="text-sm sm:text-base font-semibold text-gray-700" id="opt-txt-${oIdx}">${option}</div>
+                `;
+                optionsContainer.appendChild(button);
+            });
+
+            // Update Progress Sesi
+            document.getElementById('progress-text').innerText = `Soal ${index + 1} dari ${activeQuestions.length}`;
+            const progressPercentage = ((index + 1) / activeQuestions.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progressPercentage}%`;
+
+            // Atur tombol aksi bawah ke state "Periksa"
+            const nextBtn = document.getElementById('btn-next');
+            nextBtn.innerHTML = `<span>Periksa</span> <i class="fa-solid fa-arrow-right"></i>`;
+            nextBtn.className = "bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-xl shadow-md flex items-center gap-2 transition-all";
+
+            // Sesi Navigasi Update Highlight Active
+            updateNavActiveHighlight();
+        }
+
+        // Aksi ketika siswa mengklik salah satu opsi jawaban
+        function selectOption(idx) {
+            if (isAnswerSubmitted) return; // Jika sudah diperiksa/dikunci tidak bisa ganti lagi
+
+            selectedOptionIndex = idx;
+            
+            // Bersihkan semua highlight opsi
+            document.querySelectorAll('[id^="opt-"]').forEach(opt => {
+                opt.classList.remove('border-blue-500', 'bg-blue-50/30');
+            });
+            document.querySelectorAll('[id^="opt-lbl-"]').forEach(lbl => {
+                lbl.classList.remove('bg-blue-500', 'text-white');
+                lbl.classList.add('bg-gray-100', 'text-gray-700');
+            });
+
+            // Highlight pilihan terpilih
+            const selectedOpt = document.getElementById(`opt-${idx}`);
+            selectedOpt.classList.add('border-blue-500', 'bg-blue-50/30');
+            
+            const selectedLbl = document.getElementById(`opt-lbl-${idx}`);
+            selectedLbl.classList.remove('bg-gray-100', 'text-gray-700');
+            selectedLbl.classList.add('bg-blue-500', 'text-white');
+        }
+
+        // Memeriksa jawaban benar atau salah atau bergeser ke soal berikutnya
+        function submitOrNext() {
+            if (!isAnswerSubmitted) {
+                // State: Ingin mengunci jawaban/Memeriksa
+                if (selectedOptionIndex === null) {
+                    showToast("Harap pilih salah satu jawaban terlebih dahulu!", "warning");
+                    return;
+                }
+
+                checkAnswer();
+            } else {
+                // State: Ingin bergeser ke soal berikutnya
+                goToNextQuestion();
+            }
+        }
+
+        // Kunci & periksa akurasi jawaban yang diklik siswa
+        function checkAnswer() {
+            isAnswerSubmitted = true;
+            const currentQuestion = activeQuestions[currentQuestionIndex];
+            const correctIndex = currentQuestion.correct;
+            const isCorrect = (selectedOptionIndex === correctIndex);
+
+            // Simpan log jawaban untuk riwayat di akhir
+            userAnswersTrack.push({
+                questionIndex: currentQuestionIndex,
+                userChoice: selectedOptionIndex,
+                isCorrect: isCorrect
+            });
+
+            // Berikan visual feedback secara langsung pada tombol opsi
+            const selectedOpt = document.getElementById(`opt-${selectedOptionIndex}`);
+            const correctOpt = document.getElementById(`opt-${correctIndex}`);
+            const feedbackArea = document.getElementById('feedback-area');
+            const feedbackStatus = document.getElementById('feedback-status');
+            const feedbackExp = document.getElementById('feedback-explanation');
+
+            // Reset kelas feedback
+            feedbackArea.className = "p-4 rounded-xl space-y-2 mt-4 ";
+
+            if (isCorrect) {
+                // BENAR
+                selectedOpt.classList.remove('border-blue-500', 'bg-blue-50/30');
+                selectedOpt.classList.add('border-emerald-500', 'bg-emerald-50/20');
+                
+                const selectedLbl = document.getElementById(`opt-lbl-${selectedOptionIndex}`);
+                selectedLbl.classList.remove('bg-blue-500');
+                selectedLbl.classList.add('bg-emerald-500');
+
+                feedbackArea.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-100');
+                feedbackStatus.innerHTML = `<i class="fa-solid fa-circle-check text-xl text-emerald-600"></i> Jawabanmu Benar!`;
+            } else {
+                // SALAH
+                selectedOpt.classList.remove('border-blue-500', 'bg-blue-50/30');
+                selectedOpt.classList.add('border-red-500', 'bg-red-50/20');
+
+                const selectedLbl = document.getElementById(`opt-lbl-${selectedOptionIndex}`);
+                selectedLbl.classList.remove('bg-blue-500');
+                selectedLbl.classList.add('bg-red-500');
+
+                // Tunjukkan opsi jawaban yang benar (highlight hijau tipis)
+                correctOpt.classList.add('border-emerald-500', 'bg-emerald-50/10');
+                const correctLbl = document.getElementById(`opt-lbl-${correctIndex}`);
+                correctLbl.classList.remove('bg-gray-100', 'text-gray-700');
+                correctLbl.classList.add('bg-emerald-500', 'text-white');
+
+                feedbackArea.classList.add('bg-red-50', 'text-red-800', 'border', 'border-red-100');
+                feedbackStatus.innerHTML = `<i class="fa-solid fa-circle-xmark text-xl text-red-600"></i> Jawabanmu Kurang Tepat`;
+            }
+
+            // Tampilkan penjelasan pembahasan
+            feedbackExp.innerHTML = `<b>Pembahasan:</b> ${currentQuestion.exp}`;
+            feedbackArea.classList.remove('hidden');
+
+            // Update status visual pada navigasi samping
+            const navBox = document.getElementById(`nav-box-${currentQuestionIndex}`);
+            navBox.className = `w-10 h-10 rounded-xl font-bold text-sm flex items-center justify-center transition-all ${
+                isCorrect ? 'bg-emerald-100 text-emerald-700 border-2 border-emerald-400' : 'bg-red-100 text-red-700 border-2 border-red-400'
+            }`;
+
+            // Ubah tombol navigasi pengerjaan menjadi "Selanjutnya"
+            const nextBtn = document.getElementById('btn-next');
+            if (currentQuestionIndex < activeQuestions.length - 1) {
+                nextBtn.innerHTML = `<span>Selanjutnya</span> <i class="fa-solid fa-arrow-right"></i>`;
+                nextBtn.className = "bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-xl shadow-md flex items-center gap-2 transition-all";
+            } else {
+                nextBtn.innerHTML = `<span>Selesai & Lihat Skor</span> <i class="fa-solid fa-square-poll-vertical"></i>`;
+                nextBtn.className = "bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-8 rounded-xl shadow-md flex items-center gap-2 transition-all";
+            }
+        }
+
+        // Pindah ke indeks pertanyaan berikutnya
+        function goToNextQuestion() {
+            if (currentQuestionIndex < activeQuestions.length - 1) {
+                loadQuestion(currentQuestionIndex + 1);
+            } else {
+                // Jika sudah habis, langsung tampilkan hasil skoring
+                showResultScreen();
+            }
+        }
+
+        // Membangun navigasi grid soal di sisi kanan layar kuis
+        function buildNavigationGrid() {
+            const navGrid = document.getElementById('nav-grid');
+            navGrid.innerHTML = '';
+
+            activeQuestions.forEach((_, qIdx) => {
+                const box = document.createElement('button');
+                box.type = 'button';
+                box.id = `nav-box-${qIdx}`;
+                box.innerText = qIdx + 1;
+                // Selama pengerjaan, dilarang lompat manual setelah dikunci demi kestabilan belajar interaktif
+                box.className = "w-10 h-10 rounded-xl font-bold text-sm flex items-center justify-center border border-gray-200 text-gray-400 bg-gray-50/50 cursor-not-allowed";
+                navGrid.appendChild(box);
+            });
+        }
+
+        // Berikan ringkasan highlight tipis pada kotak nomor soal aktif
+        function updateNavActiveHighlight() {
+            activeQuestions.forEach((_, qIdx) => {
+                const box = document.getElementById(`nav-box-${qIdx}`);
+                // Jika soal aktif dan belum terjawab/belum dikunci, beri highlight biru
+                if (qIdx === currentQuestionIndex && !isAnswerSubmitted) {
+                    box.className = "w-10 h-10 rounded-xl font-bold text-sm flex items-center justify-center bg-blue-100 text-blue-700 border-2 border-blue-500";
+                }
+            });
+        }
+
+
+        // --- PANEL RESULT SCREEN (SKORING & EVALUASI) ---
+        function showResultScreen() {
+            // Berhentikan timer
+            clearInterval(quizTimerInterval);
+
+            // Hitung Statistik
+            let correctCount = 0;
+            userAnswersTrack.forEach(track => {
+                if (track.isCorrect) correctCount++;
+            });
+
+            const totalQ = activeQuestions.length;
+            const finalScore = Math.round((correctCount / totalQ) * 100);
+            const wrongCount = totalQ - correctCount;
+
+            // Render stats ke layar
+            document.getElementById('res-score').innerText = finalScore;
+            document.getElementById('res-correct').innerText = correctCount;
+            document.getElementById('res-wrong').innerText = wrongCount;
+            document.getElementById('res-time').innerText = document.getElementById('quiz-timer').innerText;
+
+            // Kategori evaluasi dan box warna
+            const feedbackBox = document.getElementById('result-feedback-box');
+            if (finalScore >= 80) {
+                feedbackBox.className = "p-5 rounded-2xl max-w-xl mx-auto text-sm font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200";
+                feedbackBox.innerHTML = `🏆 Luar Biasa! Kamu sangat siap menghadapi Lomba Tingkat Kabupaten. Pertahankan prestasimu dan terus asah kecepatan mengerjakannya!`;
+            } else if (finalScore >= 60) {
+                feedbackBox.className = "p-5 rounded-2xl max-w-xl mx-auto text-sm font-semibold bg-amber-50 text-amber-800 border border-amber-200";
+                feedbackBox.innerHTML = `👍 Cukup Baik! Kamu sudah menguasai sebagian besar materi. Ayo ulas kembali kesalahanmu di bawah dan coba latihan ulang dengan soal baru agar skor meningkat.`;
+            } else {
+                feedbackBox.className = "p-5 rounded-2xl max-w-xl mx-auto text-sm font-semibold bg-red-50 text-red-800 border border-red-200";
+                feedbackBox.innerHTML = `📚 Tetap Semangat! Lomba Tingkat Kabupaten memang membutuhkan ketelitian lebih. Gunakan ringkasan pembahasan di bawah untuk memahami rumus dan polanya, lalu coba lagi.`;
+            }
+
+            // Render Detail Evaluasi Soal satu per satu
+            const summaryList = document.getElementById('result-summary-list');
+            summaryList.innerHTML = '';
+
+            activeQuestions.forEach((qObj, qIdx) => {
+                const userTrack = userAnswersTrack.find(t => t.questionIndex === qIdx);
+                const isCorrect = userTrack ? userTrack.isCorrect : false;
+                const userAnsText = userTrack ? qObj.a[userTrack.userChoice] : "Tidak Dijawab";
+                const correctAnsText = qObj.a[qObj.correct];
+
+                const div = document.createElement('div');
+                div.className = "py-4 space-y-2";
+                div.innerHTML = `
+                    <div class="flex items-start justify-between gap-3">
+                        <div class="space-y-1">
+                            <span class="text-xs font-bold uppercase ${isCorrect ? 'text-emerald-600' : 'text-red-500'}">
+                                ${isCorrect ? '✓ BENAR' : '✗ KURANG TEPAT'}
+                            </span>
+                            <h4 class="font-bold text-gray-800 text-sm sm:text-base leading-relaxed">${qIdx + 1}. ${qObj.q}</h4>
+                        </div>
+                        <div class="text-xs font-bold px-3 py-1 rounded-full ${isCorrect ? 'bg-emerald-50 text-emerald-700' : 'bg-red-50 text-red-700'} shrink-0">
+                            No. ${qIdx + 1}
+                        </div>
+                    </div>
+                    <div class="text-xs space-y-1 pl-1">
+                        <div class="text-gray-600">Jawaban Kamu: <span class="font-bold ${isCorrect ? 'text-emerald-600' : 'text-red-500'}">${userAnsText}</span></div>
+                        ${!isCorrect ? `<div class="text-gray-600">Jawaban Benar: <span class="font-bold text-emerald-600">${correctAnsText}</span></div>` : ''}
+                        <div class="bg-gray-50 p-2.5 rounded-lg border border-gray-100 text-gray-500 mt-2">
+                            <b>Pembahasan:</b> ${qObj.exp}
+                        </div>
+                    </div>
+                `;
+                summaryList.appendChild(div);
+            });
+
+            // Sembunyikan panel kuis & buka hasil
+            document.getElementById('quiz-panel').classList.add('hidden');
+            document.getElementById('results-panel').classList.remove('hidden');
+        }
+
+
+        // --- TIMER UTILITIES ---
+        function startTimer() {
+            timeElapsedSeconds = 0;
+            const timerDisplay = document.getElementById('quiz-timer');
+            timerDisplay.innerText = "00:00";
+
+            if (quizTimerInterval) clearInterval(quizTimerInterval);
+
+            quizTimerInterval = setInterval(() => {
+                timeElapsedSeconds++;
+                const min = Math.floor(timeElapsedSeconds / 60).toString().padStart(2, '0');
+                const sec = (timeElapsedSeconds % 60).toString().padStart(2, '0');
+                timerDisplay.innerText = `${min}:${sec}`;
+            }, 1000);
+        }
+
+
+        // --- BACK & EXIT ACTIONS ---
+        function quitQuizPrompt() {
+            document.getElementById('confirm-modal').classList.remove('hidden');
+        }
+
+        function closeExitModal() {
+            document.getElementById('confirm-modal').classList.add('hidden');
+        }
+
+        function confirmQuit() {
+            clearInterval(quizTimerInterval);
+            closeExitModal();
+            backToMenu();
+        }
+
+        function backToMenu() {
+            document.getElementById('setup-panel').classList.remove('hidden');
+            document.getElementById('quiz-panel').classList.add('hidden');
+            document.getElementById('results-panel').classList.add('hidden');
+        }
+
+        function restartWithSameSettings() {
+            startQuiz();
+        }
+
+
+        // --- TOAST NOTIFICATION UTILITY ---
+        function showToast(msg, type = "info") {
+            // Menggantikan fungsi alert bawaan browser agar aplikasi tetap elegan dan aman di iframe
+            const toast = document.createElement('div');
+            toast.className = `fixed bottom-6 right-6 z-[200] max-w-sm p-4 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-semibold transition-all duration-300 transform translate-y-10 opacity-0 ${
+                type === 'warning' ? 'bg-orange-500 text-white' : 'bg-blue-600 text-white'
+            }`;
+            toast.innerHTML = `
+                <i class="fa-solid ${type === 'warning' ? 'fa-triangle-exclamation' : 'fa-circle-info'} text-lg"></i>
+                <span>${msg}</span>
+            `;
+            document.body.appendChild(toast);
+            
+            // Animasi masuk
+            setTimeout(() => {
+                toast.classList.remove('translate-y-10', 'opacity-0');
+            }, 50);
+
+            // Animasi keluar
+            setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => {
+                    toast.remove();
+                }, 300);
+            }, 3000);
+        }
+
+        // Jalankan default state awal pada load halaman
+        window.onload = function() {
+            // Set default pilihan level & mapel untuk memicu update visual instan
+            selectLevel('level2');
+            selectSubject('matematika');
+            setQuestionsCount(10);
+        }
+    </script>
+</body>
+</html>
